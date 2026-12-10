@@ -1,0 +1,1043 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MAC540 makinesi için servis rehberleri">
+      
+      
+      
+        <link rel="canonical" href="https://hm-info.github.io/mac540/saw_notch_offset_tr.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+      
+        
+          <link rel="alternate" href="saw_notch_offset_tr.html" hreflang="tr">
+        
+          <link rel="alternate" href="saw_notch_offset_en.html" hreflang="en">
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>MAC540 — Testere Notch Ofset Matrisi - MAC540 Manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/guide.css">
+    
+      <link rel="stylesheet" href="stylesheets/downloads.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="blue-grey">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mac540-testere-notch-ofset-matrisi" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="index.html" title="MAC540 Manual" class="md-header__button md-logo" aria-label="MAC540 Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            MAC540 Manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              MAC540 — Testere Notch Ofset Matrisi
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="blue-grey"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <nav class="guide-language" aria-label="Dil seçimi">
+  
+    <a href="saw_notch_offset_tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a>
+  
+    <a href="saw_notch_offset_en.html" lang="en" hreflang="en">English</a>
+  
+</nav>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="MAC540 Manual" class="md-nav__button md-logo" aria-label="MAC540 Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    MAC540 Manual
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Başlangıç
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testere
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Testere
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testere notch ofset matrisi
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="saw_notch_offset_tr.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testere notch ofset matrisi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-ne-ise-yarar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Ne işe yarar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ustten-gorunus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Üstten görünüş
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-matris" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Matris
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-hangi-satr-hangi-yuzey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Hangi satır hangi yüzey
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-olcum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Ölçüm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-duzeltme-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Düzeltme kuralları
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-uygulama-admlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Uygulama adımları
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-snrlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Sınırlar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-ne-ise-yarar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Ne işe yarar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ustten-gorunus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Üstten görünüş
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-matris" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Matris
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-hangi-satr-hangi-yuzey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Hangi satır hangi yüzey
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-olcum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Ölçüm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-duzeltme-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Düzeltme kuralları
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-uygulama-admlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Uygulama adımları
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-snrlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Sınırlar
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="mac540-testere-notch-ofset-matrisi">MAC540 — Testere Notch Ofset Matrisi</h1>
+<div class="document-tools">
+<p><a href="saw_notch_offset_en.html">English</a> · <strong><a href="downloads/mac540-saw-notch-offset-tr.pdf">PDF indir</a></strong></p>
+</div>
+<p>Bu rehber, MAC540'ta 500 mm testereyle açılan notch yüzeylerinin post processor (PP) içindeki ofset matrisiyle nasıl ayarlandığını anlatır. Servis personeli içindir.</p>
+<p>Geçerli sürüm: <strong>PP 27.1-sc ve sonrası.</strong> cnc dosyasının başlığında <code>PP-Ver. 27.1-sc</code> yazar.</p>
+<h2 id="1-ne-ise-yarar">1. Ne işe yarar</h2>
+<ul>
+<li>500 mm testereyle açılan notch yüzeyleri, makinedeki küçük ayar farkları yüzünden birkaç onda bir mm kayabilir.</li>
+<li>PP, her notch'a testerenin açısına (A/C) göre bir ofset ekler. Böylece yüzey olması gereken yere gelir.</li>
+<li>Notch = camQuix'teki iş tipi <strong>Notch</strong>.</li>
+<li>Etkilenmeyenler: uç (tam) kesimler, parça arası tam kesimler, frezeler ve 140 mm disk.</li>
+</ul>
+<h2 id="2-ustten-gorunus">2. Üstten görünüş</h2>
+<p><img alt="Profilin üstten görünüşü: baş ve son uçlarda ön ve arka köşelerde notch, X yüzeyi, Y yüzeyi ve köşe çentiği" src="images/notch_top_view_tr.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Terim</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baş / son ucu</td>
+<td>Profilin iki ucu. Baş = X küçük taraf, son = X büyük taraf.</td>
+</tr>
+<tr>
+<td>Ön / arka</td>
+<td>Ön = Y küçük taraf (Y = 0). Arka = Y büyük taraf.</td>
+</tr>
+<tr>
+<td>X yüzeyi</td>
+<td>Notch'un X eksenine dik yüzeyi. Notch boyunu (X ölçüsü) belirler.</td>
+</tr>
+<tr>
+<td>Y yüzeyi</td>
+<td>Notch'un Y eksenine dik yüzeyi. Notch derinliğini (Y ölçüsü) belirler.</td>
+</tr>
+<tr>
+<td>Köşe çentiği</td>
+<td>İki kesim köşede birbirini geçince kalan ince yarık. Her köşede iki yönde olabilir: X yönü ve Y yönü.</td>
+</tr>
+<tr>
+<td>Köşe notch</td>
+<td>Profilin köşesinden açılan dikdörtgen notch: bir X yüzeyi ve bir Y yüzeyi. Bölüm 2'deki çizim.</td>
+</tr>
+<tr>
+<td>Kademe</td>
+<td>Profilin ucunda üstten açılan basamak: bir X yüzeyi ve bir üst yatay kesim (A = 0).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-matris">3. Matris</h2>
+<p>Matris PP betiğinin üst kısmındadır (<code>sawNotchOffsets</code>). Her satır bir açıdır:</p>
+<pre><code>[A, C, dX, dY, dZ, taraf, tip]
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Alan</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A, C</td>
+<td>Notch'un cnc'deki <code>#CS ON [x,y,z,A,0,C]</code> satırındaki A ve C değerleri.</td>
+</tr>
+<tr>
+<td>dX, dY, dZ</td>
+<td>Notch başlangıç noktasına eklenen ofset (mm). dZ köşe notch'ta 0; kademenin üst yatay kesiminde (A = 0) derinliği ayarlar.</td>
+</tr>
+<tr>
+<td>taraf</td>
+<td>0 = ön + arka, 1 = yalnız ön, 2 = yalnız arka.</td>
+</tr>
+<tr>
+<td>tip</td>
+<td>0 = hepsi, 1 = yalnız köşe notch, 2 = yalnız kademe. Yazılmazsa 0.</td>
+</tr>
+</tbody>
+</table>
+<p>Kurallar:</p>
+<ul>
+<li>360° eşdeğer açılar aynı sayılır: C 90 = C −270.</li>
+<li>Matriste olmayan açı = ofset 0.</li>
+<li>Aynı açı (ve aynı taraf, tip) iki satırda varsa <strong>üstteki satır</strong> geçer.</li>
+<li>Ön / arka ayrımı: notch'un Y konumu profil genişliğinin yarısından küçükse ön, değilse arka.</li>
+<li>Köşe / kademe ayrımını PP kendisi yapar (camQuix'teki kesim çizgisinin yönünden). Ayırt edemezse (eğik kesim) <strong>üstteki köşe satırı</strong> geçer.</li>
+<li>Ondalık ayırıcı <strong>nokta</strong>: <code>0.25</code>. Virgül yazmayın; virgül değerleri böler.</li>
+<li>Satırlar arasında virgül olur, <strong>son satırdan sonra virgül olmaz</strong>.</li>
+<li>Yazım hatasında camQuix "Error in Post Processor" verir ve NC yazmaz.</li>
+</ul>
+<h2 id="4-hangi-satr-hangi-yuzey">4. Hangi satır hangi yüzey</h2>
+<table>
+<thead>
+<tr>
+<th>Köşe / yüzey</th>
+<th>A</th>
+<th>C</th>
+<th>taraf</th>
+<th>Ayarlanan bileşen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baş X yüzeyi (ön / arka)</td>
+<td>90</td>
+<td>−90</td>
+<td>1 / 2</td>
+<td>dX (yüzey), dY (Y yönü çentik)</td>
+</tr>
+<tr>
+<td>Son X yüzeyi (ön / arka)</td>
+<td>90</td>
+<td>−270</td>
+<td>1 / 2</td>
+<td>dX (yüzey), dY (Y yönü çentik)</td>
+</tr>
+<tr>
+<td>Baş-arka Y yüzeyi</td>
+<td>90</td>
+<td>−180</td>
+<td>0</td>
+<td>dY (yüzey), dX (X yönü çentik)</td>
+</tr>
+<tr>
+<td>Baş-ön Y yüzeyi</td>
+<td>−90</td>
+<td>−180</td>
+<td>0</td>
+<td>dY (yüzey), dX (X yönü çentik)</td>
+</tr>
+<tr>
+<td>Son-ön Y yüzeyi</td>
+<td>90</td>
+<td>0</td>
+<td>0</td>
+<td>dY (yüzey), dX (X yönü çentik)</td>
+</tr>
+<tr>
+<td>Son-arka Y yüzeyi</td>
+<td>−90</td>
+<td>0</td>
+<td>0</td>
+<td>dY (yüzey), dX (X yönü çentik)</td>
+</tr>
+</tbody>
+</table>
+<p>Köşe notch satırlarının tipi 1'dir. Kademe satırları:</p>
+<table>
+<thead>
+<tr>
+<th>Kademe yüzeyi</th>
+<th>A</th>
+<th>C</th>
+<th>taraf</th>
+<th>tip</th>
+<th>Ayarlanan bileşen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baş X yüzeyi</td>
+<td>90</td>
+<td>−90</td>
+<td>0</td>
+<td>2</td>
+<td>dX (yüzey)</td>
+</tr>
+<tr>
+<td>Son X yüzeyi</td>
+<td>90</td>
+<td>−270</td>
+<td>0</td>
+<td>2</td>
+<td>dX (yüzey)</td>
+</tr>
+<tr>
+<td>Baş üst yatay kesim</td>
+<td>0</td>
+<td>−90</td>
+<td>0</td>
+<td>0</td>
+<td>dZ (kademe derinliği)</td>
+</tr>
+<tr>
+<td>Son üst yatay kesim</td>
+<td>0</td>
+<td>−270</td>
+<td>0</td>
+<td>0</td>
+<td>dZ (kademe derinliği)</td>
+</tr>
+</tbody>
+</table>
+<p>X yüzeyleri ön ve arkada aynı A/C ile kesilir. Bu yüzden ön ve arka için iki ayrı satır (taraf 1 ve 2) gerekir.</p>
+<p>Kademenin X yüzeyi, köşe notch'un X yüzeyiyle de aynı A/C ile kesilir. Tip sütunu olmadan kademe, köşe notch'un X ofsetini alır ve X yüzeyi yaklaşık 1 mm kayar (köşe ofsetleri ±1 mm civarındadır). Bu yüzden kademe X için ayrı satır (tip 2) gerekir.</p>
+<p>Örnek matris (bir makinenin ayar sonrası değerleri; <strong>örnektir</strong>, her makinede ölçülerek bulunur):</p>
+<pre><code>sawNotchOffsets = [
+//    A     C      dX     dY    dZ  taraf tip
+    [ 90, -180, -0.13,  1.00, 0.0, 0, 1],   // bas-arka Y yuzeyi (kose)
+    [-90, -180, -0.15, -0.85, 0.0, 0, 1],   // bas-on Y yuzeyi (kose)
+    [ 90,    0,  0.25, -0.70, 0.0, 0, 1],   // son-on Y yuzeyi (kose)
+    [-90,    0,  0.35,  1.25, 0.0, 0, 1],   // son-arka Y yuzeyi (kose)
+    [ 90,  -90, -0.95,  0.00, 0.0, 1, 1],   // bas X yuzeyi on (kose)
+    [ 90,  -90, -0.95,  0.20, 0.0, 2, 1],   // bas X yuzeyi arka (kose)
+    [ 90, -270,  1.00,  0.00, 0.0, 1, 1],   // son X yuzeyi on (kose)
+    [ 90, -270,  1.17,  0.35, 0.0, 2, 1],   // son X yuzeyi arka (kose)
+    [ 90,  -90,  0.00,  0.00, 0.0, 0, 2],   // bas X yuzeyi (kademe)
+    [ 90, -270,  0.00,  0.00, 0.0, 0, 2],   // son X yuzeyi (kademe)
+    [  0,  -90,  0.00,  0.00, 0.0, 0, 0],   // bas ust yatay kesim (kademe)
+    [  0, -270,  0.00,  0.00, 0.0, 0, 0]    // son ust yatay kesim (kademe)
+];
+</code></pre>
+<h2 id="5-olcum">5. Ölçüm</h2>
+<ul>
+<li>Kumpasla ölçün.</li>
+<li>Notch yüzeyinin <strong>düz kısmından</strong> ölçün; köşedeki çentikten uzakta, köşeden yaklaşık 10 mm içeride.</li>
+<li>Her köşe için iki ölçü alın:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Ölçü</th>
+<th>Nereden nereye</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X (notch boyu)</td>
+<td>Parça ucundan X yüzeyine.</td>
+</tr>
+<tr>
+<td>Y (notch derinliği)</td>
+<td>Ön köşede ön yüzden, arka köşede arka yüzden Y yüzeyine.</td>
+</tr>
+<tr>
+<td>Kademe X</td>
+<td>Parça ucundan kademenin X yüzeyine.</td>
+</tr>
+<tr>
+<td>Kademe derinliği</td>
+<td>Profilin üst yüzünden kademenin yatay yüzüne.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Sapma</strong> = ölçülen − nominal. Nominal, cnc'deki notch ölçüsüdür.</li>
+<li><strong>Profil genişliği:</strong> arka köşenin Y derinliği arka yüzden ölçülür, makine ise ön dayamaya göre keser. Profil nominalden geniş ya da dar ise iki arka köşenin Y sapması birlikte aynı miktar kayar. İki arka Y birlikte sapıyor, ön Y'ler doğruysa önce profil genişliğini kumpasla ölçün; fark profilden geliyorsa matrise dokunmayın.</li>
+<li><strong>Çentik</strong> = köşede ölçülen − düz yüzeyde ölçülen (o yöndeki yarık uzunluğu).</li>
+</ul>
+<h2 id="6-duzeltme-kurallar">6. Düzeltme kuralları</h2>
+<table>
+<thead>
+<tr>
+<th>Ne ölçüldü</th>
+<th>Hangi satır</th>
+<th>Yeni değer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baş X yüzeyi sapması</td>
+<td>Baş X yüzeyi (taraf 1 / 2), dX</td>
+<td>eski dX − X sapması</td>
+</tr>
+<tr>
+<td>Son X yüzeyi sapması</td>
+<td>Son X yüzeyi (taraf 1 / 2), dX</td>
+<td>eski dX + X sapması</td>
+</tr>
+<tr>
+<td>Ön köşe Y yüzeyi sapması</td>
+<td>O köşenin Y yüzeyi, dY</td>
+<td>eski dY − Y sapması</td>
+</tr>
+<tr>
+<td>Arka köşe Y yüzeyi sapması</td>
+<td>O köşenin Y yüzeyi, dY</td>
+<td>eski dY + Y sapması</td>
+</tr>
+<tr>
+<td>X yönü çentik, baş köşe</td>
+<td>O köşenin Y yüzeyi, dX</td>
+<td>eski dX − çentik</td>
+</tr>
+<tr>
+<td>X yönü çentik, son köşe</td>
+<td>O köşenin Y yüzeyi, dX</td>
+<td>eski dX + çentik</td>
+</tr>
+<tr>
+<td>Y yönü çentik, ön köşe</td>
+<td>O köşenin X yüzeyi (taraf 1), dY</td>
+<td>eski dY − çentik</td>
+</tr>
+<tr>
+<td>Y yönü çentik, arka köşe</td>
+<td>O köşenin X yüzeyi (taraf 2), dY</td>
+<td>eski dY + çentik</td>
+</tr>
+<tr>
+<td>Kademe baş X yüzeyi sapması</td>
+<td>Baş X kademe (tip 2), dX</td>
+<td>eski dX − X sapması</td>
+</tr>
+<tr>
+<td>Kademe son X yüzeyi sapması</td>
+<td>Son X kademe (tip 2), dX</td>
+<td>eski dX + X sapması</td>
+</tr>
+<tr>
+<td>Kademe derinliği sapması (o uç)</td>
+<td>O ucun üst yatay kesimi (A 0), dZ</td>
+<td>eski dZ + derinlik sapması</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>X yönü çentik: Y yüzeyi kesimi X yüzeyini geçmiştir.</li>
+<li>Y yönü çentik: X yüzeyi kesimi Y yüzeyini geçmiştir.</li>
+<li>dZ artı = yatay kesim yukarı kayar, kademe sığlaşır. Kademe derin geldiyse (sapma artı) dZ artar.</li>
+<li>Bir satırın yüzeye paralel bileşeni yüzeyi kaydırmaz; yalnız kesimin köşede nerede bittiğini değiştirir.</li>
+<li><strong>Yüzeyi kaydırınca o köşenin çentiği de aynı miktar değişir.</strong> Örnek: son X yüzeyini dX ile 0,17 mm sona doğru kaydırırsanız, Y yüzeyi kesimi yerinde kaldığı için o köşede yaklaşık 0,17 mm X yönü çentik açılır. Yüzey düzeltmesiyle birlikte o köşenin diğer satırını da (burada Y yüzeyi satırının dX'i) aynı miktar düzeltin, ya da bir sonraki ölçümde çentiğe bakın.</li>
+</ul>
+<p>Dikkat:</p>
+<ul>
+<li><strong>Çentiği sıfırın altına indirmeyin.</strong> İki kesim köşede buluşmazsa hurda blok kopmaz. 0–0,05 mm çentik bırakın. Değişiklikten sonra hurdanın temiz koptuğunu kontrol edin.</li>
+<li>Ölçüm turdan tura ±0,1 mm oynar. <strong>0,1 mm altındaki sapmayı düzeltmeye çalışmayın.</strong></li>
+<li>Bir seferde yalnız ölçtüğünüz köşelerin satırlarını değiştirin.</li>
+</ul>
+<blockquote>
+<p><strong>Örnek hesap</strong></p>
+<p>Nominal notch: 30 × 30 mm. Son-arka köşe ölçüldü:</p>
+<ul>
+<li>X, düz yüzeyde: 30,17 mm → sapma +0,17 mm.</li>
+<li>Y, düz yüzeyde: 30,10 mm; Y, köşede: 30,45 mm → Y yönü çentik = 30,45 − 30,10 = 0,35 mm.</li>
+</ul>
+<p>Son X yüzeyi → yeni dX = eski dX + sapma = 1,00 + 0,17 = <strong>1,17</strong>.</p>
+<p>Arka köşede Y yönü çentik → son X yüzeyi arka satırının dY'si = eski dY + çentik = 0,00 + 0,35 = <strong>0,35</strong>.</p>
+<p>Satır (A 90, C −270, taraf 2): <code>[90, -270, 1.17, 0.35, 0.0, 2]</code></p>
+</blockquote>
+<h2 id="7-uygulama-admlar">7. Uygulama adımları</h2>
+<ol>
+<li><code>C:\ProgramData\camProx\Machpar\MAC540.pp</code> dosyasını <code>Machpar</code> dışındaki bir klasöre tarihli adla yedekleyin (ör. <code>C:\ProgramData\camProx\Yedek_PP\MAC540_2026-12-10.pp</code>).</li>
+<li>Değişiklikten önce, ölçtüğünüz işin cnc dosyasını saklayın (karşılaştırma için).</li>
+<li>camProx PP düzenleyicisinden <code>MAC540.pp</code>'yi açın. Düzenleyici şifrelidir; şifre servis birimindedir.</li>
+<li><code>sawNotchOffsets</code> satırlarını düzenleyin. Ondalıkta nokta kullanın; son satırdan sonra virgül koymayın. Yeni satır eklerken 7 değer yazın (taraf ve tip dahil).</li>
+<li>Kaydedin.</li>
+<li>camQuix'i kapatıp yeniden açın.</li>
+<li>İşi yeniden post edin.</li>
+<li>cnc dosyasını kontrol edin:<ul>
+<li>Başlıkta <code>PP-Ver. 27.1-sc</code> yazmalı.</li>
+<li>Değiştirdiğiniz notch'un <code>#CS ON</code> satırında X/Y = nominal + ofset olmalı. Eski cnc ile fark, matristeki değişiklik kadar olmalı.</li>
+<li>Uç kesim satırları değişmemiş olmalı.</li>
+</ul>
+</li>
+<li>Kesin, ölçün. Gerekirse 5. bölümden tekrarlayın.</li>
+</ol>
+<p><strong>Geri dönüş:</strong> yedeği <code>MAC540.pp</code> adıyla <code>Machpar</code> klasörüne geri kopyalayın, camQuix'i kapatıp açın.</p>
+<h2 id="8-snrlar">8. Sınırlar</h2>
+<ul>
+<li>Profil camQuix'te ters çevrilmiş (Turn) post edilirse ön ve arka yer değiştirebilir. Bu durumda arka X yüzeyi satırının ofsetinin doğru notch'a gittiğini cnc'de kontrol edin.</li>
+<li>Profil genişliği okunamazsa ön / arka ayrımı yapılmaz; o açıdaki <strong>üstteki satır</strong> geçer.</li>
+<li>Tip sütunu 2026-12-10 sürümüyle geldi. Eski 6 değerli satırlar çalışır (tip = 0, köşe ve kademeye birlikte uygulanır).</li>
+<li>Değerler profile ve notch boyuna göre ±0,1–0,2 mm değişebilir. Farklı bir profilde ilk kesimde ölçüm yapın.</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.expand", "navigation.top", "search.highlight"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
