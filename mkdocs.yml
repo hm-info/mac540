@@ -1,0 +1,56 @@
+site_name: MAC540 Manual
+site_description: MAC540 makinesi için servis rehberleri
+site_url: https://hm-info.github.io/mac540/
+
+docs_dir: docs
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: tr
+  features:
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue-grey
+      accent: blue-grey
+
+nav:
+  - Türkçe:
+      - Başlangıç: index.md
+      - Testere:
+          - Testere notch ofset matrisi: saw_notch_offset_tr.md
+  - English:
+      - Getting Started: home-en.md
+      - Saw:
+          - Saw notch offset matrix: saw_notch_offset_en.md
+
+use_directory_urls: false
+
+plugins:
+  - search
+
+markdown_extensions:
+  - md_in_html
+  - tables
+  - attr_list
+  - admonition
+
+hooks:
+  - hooks/pdf_export.py
+  - hooks/navigation.py
+
+extra:
+  alternate:
+    - name: Türkçe
+      link: index.html
+      lang: tr
+    - name: English
+      link: home-en.html
+      lang: en
+
+extra_css:
+  - stylesheets/guide.css
+  - stylesheets/downloads.css
