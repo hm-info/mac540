@@ -78,9 +78,9 @@ sawNotchOffsets = [
     [ 90, -180, -0.13,  1.00, 0.0, 0],   // head-rear Y face
     [-90, -180, -0.15, -0.85, 0.0, 0],   // head-front Y face
     [ 90,    0,  0.25, -0.70, 0.0, 0],   // tail-front Y face
-    [-90,    0,  0.15,  1.25, 0.0, 0],   // tail-rear Y face
+    [-90,    0,  0.35,  1.25, 0.0, 0],   // tail-rear Y face
     [ 90,  -90, -0.95,  0.00, 0.0, 1],   // head X face front
-    [ 90,  -90, -0.95,  0.10, 0.0, 2],   // head X face rear
+    [ 90,  -90, -0.95,  0.20, 0.0, 2],   // head X face rear
     [ 90, -270,  1.00,  0.00, 0.0, 1],   // tail X face front
     [ 90, -270,  1.17,  0.35, 0.0, 2]    // tail X face rear
 ];
@@ -98,6 +98,7 @@ sawNotchOffsets = [
 | Y (notch depth) | From the front face at a front corner, from the rear face at a rear corner, to the Y face. |
 
 - **Deviation** = measured − nominal. Nominal is the notch dimension in the cnc file.
+- **Profile width:** the Y depth of a rear corner is measured from the rear face, while the machine cuts from the front fence. If the profile is wider or narrower than nominal, the Y deviation of both rear corners shifts together by the same amount. If both rear Y values deviate together and the front Y values are correct, measure the profile width with a caliper first; if the difference comes from the profile, do not change the matrix.
 - **Slit** = value measured at the corner − value measured on the flat face (slit length in that direction).
 
 ## 6. Correction rules
@@ -116,6 +117,7 @@ sawNotchOffsets = [
 - X-direction slit: the Y-face cut has run past the X face.
 - Y-direction slit: the X-face cut has run past the Y face.
 - The component of a row that is parallel to its face does not move the face; it only changes where the cut ends at the corner.
+- **Moving a face changes the slit at that corner by the same amount.** Example: if you move the tail X face 0.17 mm towards the end with dX, the Y-face cut stays where it was, so an X-direction slit of about 0.17 mm opens at that corner. Correct the other row of that corner (here the dX of the Y-face row) by the same amount together with the face correction, or check the slit at the next measurement.
 
 Caution:
 

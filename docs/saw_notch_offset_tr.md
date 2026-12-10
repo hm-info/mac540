@@ -78,9 +78,9 @@ sawNotchOffsets = [
     [ 90, -180, -0.13,  1.00, 0.0, 0],   // bas-arka Y yuzeyi
     [-90, -180, -0.15, -0.85, 0.0, 0],   // bas-on Y yuzeyi
     [ 90,    0,  0.25, -0.70, 0.0, 0],   // son-on Y yuzeyi
-    [-90,    0,  0.15,  1.25, 0.0, 0],   // son-arka Y yuzeyi
+    [-90,    0,  0.35,  1.25, 0.0, 0],   // son-arka Y yuzeyi
     [ 90,  -90, -0.95,  0.00, 0.0, 1],   // bas X yuzeyi on
-    [ 90,  -90, -0.95,  0.10, 0.0, 2],   // bas X yuzeyi arka
+    [ 90,  -90, -0.95,  0.20, 0.0, 2],   // bas X yuzeyi arka
     [ 90, -270,  1.00,  0.00, 0.0, 1],   // son X yuzeyi on
     [ 90, -270,  1.17,  0.35, 0.0, 2]    // son X yuzeyi arka
 ];
@@ -98,6 +98,7 @@ sawNotchOffsets = [
 | Y (notch derinliği) | Ön köşede ön yüzden, arka köşede arka yüzden Y yüzeyine. |
 
 - **Sapma** = ölçülen − nominal. Nominal, cnc'deki notch ölçüsüdür.
+- **Profil genişliği:** arka köşenin Y derinliği arka yüzden ölçülür, makine ise ön dayamaya göre keser. Profil nominalden geniş ya da dar ise iki arka köşenin Y sapması birlikte aynı miktar kayar. İki arka Y birlikte sapıyor, ön Y'ler doğruysa önce profil genişliğini kumpasla ölçün; fark profilden geliyorsa matrise dokunmayın.
 - **Çentik** = köşede ölçülen − düz yüzeyde ölçülen (o yöndeki yarık uzunluğu).
 
 ## 6. Düzeltme kuralları
@@ -116,6 +117,7 @@ sawNotchOffsets = [
 - X yönü çentik: Y yüzeyi kesimi X yüzeyini geçmiştir.
 - Y yönü çentik: X yüzeyi kesimi Y yüzeyini geçmiştir.
 - Bir satırın yüzeye paralel bileşeni yüzeyi kaydırmaz; yalnız kesimin köşede nerede bittiğini değiştirir.
+- **Yüzeyi kaydırınca o köşenin çentiği de aynı miktar değişir.** Örnek: son X yüzeyini dX ile 0,17 mm sona doğru kaydırırsanız, Y yüzeyi kesimi yerinde kaldığı için o köşede yaklaşık 0,17 mm X yönü çentik açılır. Yüzey düzeltmesiyle birlikte o köşenin diğer satırını da (burada Y yüzeyi satırının dX'i) aynı miktar düzeltin, ya da bir sonraki ölçümde çentiğe bakın.
 
 Dikkat:
 
